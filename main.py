@@ -30,6 +30,9 @@ def main() -> int:
     if len(line) > MAX_CHARS:
         print(f"entry.txt must hold 1 to {MAX_CHARS} characters", file=sys.stderr)
         return 2
+    if "\n" in line or "\r" in line:
+        print("entry.txt must hold a single line, no line breaks", file=sys.stderr)
+        return 2
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "output")
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "entry.txt").write_text(text, encoding="utf-8")
