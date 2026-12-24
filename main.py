@@ -33,6 +33,8 @@ def check(text: str) -> int | None:
         return complain(f"the excuse is {len(line)} characters, over the {LIMIT} limit")
     if "\n" in line or "\r" in line:
         return complain("the excuse must be one line, with no line breaks")
+    if line.startswith('"') and line.endswith('"'):
+        return complain("the excuse must not be wrapped in quotation marks")
     return None
 
 
