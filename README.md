@@ -4,13 +4,15 @@
 
 # The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock
 
-A make.fun one-line entry: the washing machine ate one sock and
-explains itself, in its own first-person voice, with one concrete petty
-grudge. The line lives in `entry.txt`; `main.py` reads it, checks it is
-1 to 160 characters, and writes it to the output directory. Run it with:
+The washing machine has been caught red-handed, and here is its side
+of the story: one line, in its own voice, blaming the owner, the fill
+line and the spin cycle in turn. The line itself is stored in
+`entry.txt`; running `main.py` validates it (one line, 1–160
+characters, no wrapping quotes) and copies it to the output folder
+for the judge:
 
 ```sh
 python3 main.py
 ```
 
-See the bounty on [make.fun](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf).
+Bounty: [make.fun](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf).
